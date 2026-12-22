@@ -26,7 +26,8 @@ After giving the informations to borXplo about what you want to be backed up, yo
 
 ## Install
 
-Get the latest package from [GitHub](https://github.com/Marioexplo/borXplo/releases/latest)!
+Get the latest package from [GitHub](https://github.com/Marioexplo/borXplo/releases/latest)!  
+Or, if you are on Fedora, head to my Copr repository for borXplo: https://copr.fedorainfracloud.org/coprs/marioexplo/borXplo/
 
 If you prefer installing from source, you can clone this repository, and install the dependencies in a virtual environment for python; this is what you should run:
 
